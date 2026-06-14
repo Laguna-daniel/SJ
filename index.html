@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🎀 Habitación Hello Kitty - Cuarto Rosa de Sharith 🎀</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="ui-container">
+        <div class="instructions-card">
+            <div class="instructions-icon">🎀</div>
+            <div class="instructions-text">
+                <span>🖱️ Haz clic</span> en los objetos para interactuar<br>
+                <span>✨ Arrastra</span> para rotar la cámara
+            </div>
+        </div>
+
+        <div class="friendship-badge" id="friendshipBadge">
+            <div class="heart-icon">💖</div>
+            <div class="friendship-text">Amistad<br>Nivel ∞</div>
+        </div>
+
+        <button class="image-upload-btn" id="uploadImageBtn">📸 Cambiar imágenes</button>
+
+        <audio id="blessedPlayer" loop preload="auto">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+
+        <div id="chatPanel" class="chat-panel oculto">
+            <div class="chat-header">
+                <h3>💬 Chat Inteligente de Amistad 💬</h3>
+                <button id="closeChatBtn" class="close-chat">✖</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <span class="message-sender">✨ Sharith AI ✨</span>
+                    <p>¡Hola! Soy tu asistente virtual de amistad. Puedes preguntarme lo que quieras. ¿Cómo te llamas? 💖</p>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Escribe algo..." maxlength="200">
+                <button id="sendChatBtn" class="send-btn">📨 Enviar</button>
+            </div>
+            <div class="chat-footer">
+                <small>✨ Bot con IA - Responde a cualquier pregunta ✨</small>
+            </div>
+        </div>
+
+        <div id="popup" class="popup oculto">
+            <div class="popup-header">
+                <h3 id="popupTitle">✨ Objeto Mágico ✨</h3>
+                <button id="closePopupBtn" class="close-popup">✖</button>
+            </div>
+            <div class="popup-body">
+                <p id="popupText">Mensaje secreto...</p>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="canvas3d"></canvas>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
